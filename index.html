@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 训练计划日历订阅</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 640px; margin: 48px auto; padding: 0 20px; line-height: 1.6; color: #1f2328; }
+    .card { border: 1px solid #d0d7de; border-radius: 10px; padding: 20px; background: #f6f8fa; }
+    code { background: #eaeef2; padding: 2px 6px; border-radius: 4px; word-break: break-all; }
+    .btn { display: inline-block; margin-top: 12px; margin-right: 8px; padding: 10px 16px; border-radius: 6px; text-decoration: none; font-weight: 600; cursor: pointer; border: none; font-size: 14px; }
+    .btn-primary { background: #0969da; color: #fff; }
+    .btn-secondary { background: #24292f; color: #fff; }
+  </style>
+</head>
+<body>
+  <h1>🏋️ 2026 训练计划日历订阅</h1>
+  <p>包含 <strong>背 → 腿 → 胸 → 休</strong>（4天一循环，2026-12-01 起），每日含热身、正式训练、拉伸与防伤提醒。</p>
+  <div class="card">
+    <p><strong>订阅地址（HTTPS）：</strong><br><code id="ics-url"></code></p>
+    <a id="webcal-btn" class="btn btn-primary" href="#">一键订阅（iOS / Mac 日历）</a>
+    <button id="copy-btn" class="btn btn-secondary" onclick="copyUrl()">复制订阅链接</button>
+    <p id="status" style="color:#1a7f37; margin-top:8px;"></p>
+  </div>
+  <h3>各端订阅方式</h3>
+  <ul>
+    <li><strong>iPhone / Mac</strong>：点击上方「一键订阅」，或设置 → 日历 → 账户 → 添加订阅日历，粘贴 HTTPS 链接。</li>
+    <li><strong>企业微信</strong>：日历 → 添加日历 → 订阅其他日历 → 粘贴 HTTPS 链接。</li>
+    <li><strong>Outlook / 安卓</strong>：添加日历 → 从网络/URL 订阅 → 粘贴 HTTPS 链接。</li>
+  </ul>
+  <script>
+    const icsUrl = new URL("training.ics", window.location.href).href;
+    document.getElementById("ics-url").textContent = icsUrl;
+    document.getElementById("webcal-btn").href = icsUrl.replace(/^https?:\/\//, "webcal://");
+    function copyUrl() {
+      navigator.clipboard.writeText(icsUrl).then(() => {
+        document.getElementById("status").textContent = "已复制到剪贴板！";
+      });
+    }
+  </script>
+</body>
+</html>
