@@ -3,38 +3,66 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>2026 训练计划日历订阅</title>
+  <title>2026 训练计划 // CALENDAR &amp; LOG</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Doto:wght@600;700&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 640px; margin: 48px auto; padding: 0 20px; line-height: 1.6; color: #1f2328; }
-    .card { border: 1px solid #d0d7de; border-radius: 10px; padding: 20px; background: #f6f8fa; }
-    code { background: #eaeef2; padding: 2px 6px; border-radius: 4px; word-break: break-all; }
-    .btn { display: inline-block; margin-top: 12px; margin-right: 8px; padding: 10px 16px; border-radius: 6px; text-decoration: none; font-weight: 600; cursor: pointer; border: none; font-size: 14px; }
-    .btn-primary { background: #0969da; color: #fff; }
-    .btn-secondary { background: #24292f; color: #fff; }
+    :root { --bg: #000000; --surface: #111111; --border: #222222; --text-1: #FFFFFF; --text-2: #999999; --red: #D71921; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text-1);
+      font-family: "Space Grotesk", "PingFang SC", "Microsoft YaHei", sans-serif;
+      max-width: 640px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+    }
+    .mono { font-family: "Space Mono", monospace; }
+    .doto { font-family: "Doto", "Space Mono", monospace; }
+    h1 { font-size: 28px; letter-spacing: 0.04em; margin-bottom: 10px; }
+    .dot { display: inline-block; width: 8px; height: 8px; background: var(--red); border-radius: 50%; margin-right: 8px; }
+    p { color: var(--text-2); font-size: 14px; margin-bottom: 16px; }
+    .card { background: var(--surface); border: 1px solid var(--border); padding: 20px; margin-bottom: 20px; }
+    code { background: #1A1A1A; color: var(--text-1); padding: 6px 8px; display: block; margin-top: 8px; word-break: break-all; font-family: "Space Mono", monospace; font-size: 12px; border: 1px solid var(--border); }
+    .btn { display: inline-block; margin-top: 12px; margin-right: 8px; padding: 10px 16px; text-decoration: none; font-family: "Space Mono", monospace; font-weight: 700; cursor: pointer; border: 1px solid var(--text-1); font-size: 12px; }
+    .btn-primary { background: var(--text-1); color: var(--bg); }
+    .btn-secondary { background: transparent; color: var(--text-1); }
+    .btn-accent { background: var(--red); color: var(--text-1); border-color: var(--red); }
+    ul { padding-left: 18px; color: var(--text-2); font-size: 13px; }
+    li { margin-bottom: 6px; }
   </style>
 </head>
 <body>
-  <h1>🏋️ 2026 训练计划日历订阅</h1>
-  <p>包含 <strong>背 → 腿 → 胸 → 休</strong>（4天一循环，2026-12-01 起），每日含热身、正式训练、拉伸与防伤提醒。</p>
+  <h1 class="doto"><span class="dot"></span>TRAINING HUB</h1>
+  <p>背 → 腿 → 胸 → 休（4天一循环，2026-12-01 起）。</p>
+
   <div class="card">
-    <p><strong>订阅地址（HTTPS）：</strong><br><code id="ics-url"></code></p>
-    <a id="webcal-btn" class="btn btn-primary" href="#">一键订阅（iOS / Mac 日历）</a>
-    <button id="copy-btn" class="btn btn-secondary" onclick="copyUrl()">复制订阅链接</button>
-    <p id="status" style="color:#1a7f37; margin-top:8px;"></p>
+    <div class="mono" style="font-size:12px;color:var(--text-2);">01 // 打开当日训记（记录组次并复制到剪贴板）</div>
+    <a class="btn btn-accent" href="tracker.html">OPEN TRAINING LOG →</a>
   </div>
-  <h3>各端订阅方式</h3>
+
+  <div class="card">
+    <div class="mono" style="font-size:12px;color:var(--text-2);">02 // 日历订阅地址（HTTPS）</div>
+    <code id="ics-url"></code>
+    <a id="webcal-btn" class="btn btn-primary" href="#">一键订阅（iOS / Mac）</a>
+    <button class="btn btn-secondary" onclick="copyUrl()">复制订阅链接</button>
+    <p id="status" class="mono" style="color:var(--text-1); margin-top:10px; margin-bottom:0;"></p>
+  </div>
+
   <ul>
-    <li><strong>iPhone / Mac</strong>：点击上方「一键订阅」，或设置 → 日历 → 账户 → 添加订阅日历，粘贴 HTTPS 链接。</li>
     <li><strong>企业微信</strong>：日历 → 添加日历 → 订阅其他日历 → 粘贴 HTTPS 链接。</li>
     <li><strong>Outlook / 安卓</strong>：添加日历 → 从网络/URL 订阅 → 粘贴 HTTPS 链接。</li>
   </ul>
+
   <script>
     const icsUrl = new URL("training.ics", window.location.href).href;
     document.getElementById("ics-url").textContent = icsUrl;
     document.getElementById("webcal-btn").href = icsUrl.replace(/^https?:\/\//, "webcal://");
     function copyUrl() {
       navigator.clipboard.writeText(icsUrl).then(() => {
-        document.getElementById("status").textContent = "已复制到剪贴板！";
+        document.getElementById("status").textContent = "[COPIED TO CLIPBOARD]";
       });
     }
   </script>

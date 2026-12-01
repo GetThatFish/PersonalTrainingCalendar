@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>TRAINING LOG // 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Doto:wght@600;700&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #000000;
+      --surface: #111111;
+      --surface-2: #1A1A1A;
+      --border: #222222;
+      --text-1: #FFFFFF;
+      --text-2: #999999;
+      --text-3: #666666;
+      --red: #D71921;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text-1);
+      font-family: "Space Grotesk", "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.5;
+      padding: 20px 16px 88px;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .mono { font-family: "Space Mono", monospace; font-variant-numeric: tabular-nums; }
+    .doto { font-family: "Doto", "Space Mono", monospace; }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+    }
+    .hero-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+    }
+    h1 { font-size: 28px; letter-spacing: 0.04em; font-weight: 700; }
+    .dot-live {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      background: var(--red);
+      border-radius: 50%;
+      margin-right: 8px;
+    }
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+      align-items: center;
+    }
+    input[type="date"] {
+      background: var(--surface-2);
+      color: var(--text-1);
+      border: 1px solid var(--border);
+      padding: 8px 10px;
+      font-family: "Space Mono", monospace;
+      font-size: 13px;
+      outline: none;
+    }
+    input[type="date"]:focus { border-color: var(--text-1); }
+
+    .day-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .day-tab {
+      background: var(--surface);
+      color: var(--text-2);
+      border: 1px solid var(--border);
+      padding: 10px 8px;
+      font-size: 13px;
+      cursor: pointer;
+      text-align: left;
+    }
+    .day-tab.active {
+      background: var(--text-1);
+      color: var(--bg);
+      border-color: var(--text-1);
+      font-weight: 700;
+    }
+
+    details.prep-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 12px 14px;
+      margin-bottom: 18px;
+    }
+    details.prep-box summary {
+      cursor: pointer;
+      font-size: 13px;
+      color: var(--text-2);
+      letter-spacing: 0.05em;
+    }
+    .prep-content {
+      margin-top: 10px;
+      font-size: 13px;
+      color: var(--text-2);
+      border-top: 1px solid var(--border);
+      padding-top: 10px;
+    }
+
+    .ex-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+    .ex-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .ex-title { font-size: 17px; font-weight: 700; }
+    .ex-idx { color: var(--text-3); margin-right: 8px; font-size: 14px; }
+    .ex-right { display: flex; align-items: center; gap: 8px; }
+    .ex-target { font-size: 12px; color: var(--text-2); }
+    .ex-cue {
+      margin-top: 6px;
+      margin-bottom: 12px;
+      font-size: 13px;
+      color: var(--text-2);
+      border-left: 2px solid var(--red);
+      padding-left: 10px;
+    }
+
+    .set-row {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding: 8px 0;
+      border-top: 1px solid var(--border);
+    }
+    .set-main {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .set-label {
+      width: 34px;
+      font-size: 12px;
+      color: var(--text-3);
+    }
+    .seg-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .seg-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .num-input {
+      width: 68px;
+      background: var(--surface-2);
+      color: var(--text-1);
+      border: 1px solid var(--border);
+      padding: 7px 6px;
+      font-family: "Space Mono", monospace;
+      font-size: 14px;
+      text-align: center;
+      outline: none;
+    }
+    .num-input:focus { border-color: var(--text-1); }
+    .num-input.invalid { border-color: var(--red); color: var(--red); }
+
+    .btn-sm {
+      background: transparent;
+      color: var(--text-2);
+      border: 1px solid var(--border);
+      padding: 5px 8px;
+      font-family: "Space Mono", monospace;
+      font-size: 11px;
+      cursor: pointer;
+    }
+    .btn-sm:hover { border-color: var(--text-1); color: var(--text-1); }
+    .btn-del:hover { border-color: var(--red); color: var(--red); }
+
+    .ex-actions {
+      margin-top: 10px;
+      display: flex;
+      gap: 8px;
+    }
+
+    .action-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--bg);
+      border-top: 1px solid var(--border);
+      padding: 12px 16px;
+    }
+    .action-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .status-line {
+      font-size: 12px;
+      color: var(--text-2);
+      flex: 1;
+      min-width: 180px;
+    }
+    .status-line.err { color: var(--red); }
+    .status-line.ok { color: var(--text-1); }
+    .btn-main {
+      padding: 10px 16px;
+      font-family: "Space Mono", monospace;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      border: 1px solid var(--text-1);
+    }
+    .btn-copy { background: var(--text-1); color: var(--bg); }
+    .btn-clear { background: transparent; color: var(--text-2); border-color: var(--border); }
+    .btn-clear:hover { border-color: var(--red); color: var(--red); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="hero-top">
+      <h1 class="doto"><span class="dot-live"></span>TRAINING LOG</h1>
+      <span class="mono" style="font-size:12px;color:var(--text-3);">WORKOUT_LOG v1</span>
+    </div>
+    <div class="meta-row">
+      <input type="date" id="log-date" />
+      <span class="mono" style="font-size:12px;color:var(--text-3);">负重: 正数=负重 / 0=自重 / 负数=助力</span>
+    </div>
+    <div class="day-tabs" id="day-tabs"></div>
+  </header>
+
+  <details class="prep-box" id="prep-box">
+    <summary class="mono">[+] WARM-UP &amp; STRETCH // 热身与拉伸速查</summary>
+    <div class="prep-content" id="prep-content"></div>
+  </details>
+
+  <main id="exercise-list"></main>
+
+  <div class="action-bar">
+    <div class="action-inner">
+      <div class="status-line mono" id="status-line">[READY]</div>
+      <div style="display:flex;gap:8px;">
+        <button class="btn-main btn-clear" id="btn-clear" type="button">CLEAR</button>
+        <button class="btn-main btn-copy" id="btn-copy" type="button">COPY LOG</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const DRAFT_KEY = "training_log_draft_v1";
+    const PLAN = {
+      Day1: {
+        label: "DAY 1 // 背·后束·二头·腹",
+        prep: "<strong>热身(4m)</strong>：弹力带肩绕环+面拉各1×15；直臂下压2×15(沉肩)。<br><strong>拉伸(4m)</strong>：扶墙背阔肌每侧30s×2；婴儿式45s。",
+        exercises: [
+          {
+            options: [
+              { name: "高位下拉", cue: "拉前先沉肩，手肘往腰两侧拽，忌后仰借力" },
+              { name: "引体向上", cue: "自重记0，助力记负数；全程沉肩，胸口找单杠" }
+            ],
+            sets: 4, target: "4×8-12"
+          },
+          { options: [{ name: "宽距划船", cue: "拉到胸口下沿停顿1秒，肩胛骨向中间夹紧" }], sets: 4, target: "4×10-12" },
+          { options: [{ name: "绳索面拉", cue: "拉向眉心同时大拇指朝后外旋，轻重量忌斜方肌代偿" }], sets: 4, target: "4×12-15" },
+          { options: [{ name: "上斜哑铃弯举", cue: "45°凳手臂自然下垂，充分拉长二头长头" }], sets: 3, target: "3×10-12" },
+          {
+            options: [
+              { name: "负重卷腹", cue: "慢下快起，用腹肌卷动而非腰部借力" },
+              { name: "反向山羊转体", cue: "核心收紧控制旋转幅度，忌腰椎代偿" }
+            ],
+            sets: 3, target: "3×15-20"
+          }
+        ]
+      },
+      Day2: {
+        label: "DAY 2 // 腿·髋·中束·臂",
+        prep: "<strong>热身(5m)</strong>：伟大拉伸每侧5次(底部停顿2s+转体)；徒手深蹲10次→空杆10次。<br><strong>拉伸(4m)</strong>：股四头/腘绳肌每侧30s；蝴蝶式45s。",
+        exercises: [
+          { options: [{ name: "杠铃深蹲", cue: "前2周60-65kg找轨迹，核心憋气收紧，底部不弹震" }], sets: 4, target: "4×8-10" },
+          { options: [{ name: "罗马尼亚硬拉", cue: "杠铃贴腿下放至膝下，感受腘绳肌拉伸，下背保持中立" }], sets: 3, target: "3×8-10" },
+          {
+            options: [
+              { name: "倒蹬腿举", cue: "下放至大腿贴近胸口但臀部不离垫，防下背代偿" },
+              { name: "保加利亚分腿蹲", cue: "重心略前倾，后脚仅辅助平衡，膝盖对准脚尖" }
+            ],
+            sets: 3, target: "3×10-12"
+          },
+          {
+            options: [
+              { name: "髋内收", cue: "控制离心回放，不借惯性碰撞配重片" },
+              { name: "髋外展", cue: "臀中肌发力向外推开，控制回放速度" }
+            ],
+            sets: 3, target: "3×15"
+          },
+          { options: [{ name: "哑铃侧平举", cue: "身体微前倾，手肘微屈抬至与肩同高即可" }], sets: 4, target: "4×12-15" },
+          { options: [{ name: "绳索锤式弯举", cue: "大臂夹紧身体两侧，专注肱肌与前臂发力" }], sets: 3, target: "3×12" }
+        ]
+      },
+      Day3: {
+        label: "DAY 3 // 胸·三头·后束·腹",
+        prep: "<strong>热身(4m)</strong>：弹力带肩外旋每侧15次；俯卧撑肩胛激活10次→卧推空杆/30/42.5kg。<br><strong>拉伸(4m)</strong>：门框推胸上中下各25s×2(防圆肩必做)。",
+        exercises: [
+          { options: [{ name: "平板杠铃卧推", cue: "肩胛后缩下沉锁死，落杠到乳头下沿（当前55kg×11×4）" }], sets: 4, target: "4×8-12" },
+          { options: [{ name: "上斜哑铃卧推", cue: "30°凳，沉肩推起（当前16kg×12×4，可尝试升18kg）" }], sets: 4, target: "4×10-12" },
+          { options: [{ name: "助力双杠臂屈伸", cue: "身体微前倾，下放到大臂平行地面即可（当前-26kg）" }], sets: 3, target: "3×10-12" },
+          { options: [{ name: "蝴蝶机夹胸", cue: "与反向飞鸟超级组，离心慢放2秒" }], sets: 3, target: "3×12-15" },
+          { options: [{ name: "蝴蝶机反向飞鸟", cue: "沉肩向后展开，专注肩后束平衡前后张力" }], sets: 3, target: "3×12-15" },
+          { options: [{ name: "绳索过顶臂屈伸", cue: "手肘夹紧头两侧固定，拉满三头肌长头" }], sets: 3, target: "3×12" },
+          {
+            options: [
+              { name: "负重卷腹", cue: "与过顶臂屈伸超级组交替，慢下快起" },
+              { name: "反向山羊转体", cue: "核心收紧控制旋转幅度，忌腰椎代偿" }
+            ],
+            sets: 3, target: "3×15-20"
+          }
+        ]
+      }
+    };
+
+    let currentDay = "Day1";
+    let state = {};
+    const dateInput = document.getElementById("log-date");
+    dateInput.value = new Date().toISOString().slice(0, 10);
+
+    function draftKey() {
+      return `${dateInput.value}_${currentDay}`;
+    }
+
+    function saveDraft() {
+      try {
+        const all = JSON.parse(localStorage.getItem(DRAFT_KEY) || "{}");
+        all[draftKey()] = state[currentDay];
+        localStorage.setItem(DRAFT_KEY, JSON.stringify(all));
+      } catch (_) {}
+    }
+
+    function loadDraft(dayKey) {
+      try {
+        const all = JSON.parse(localStorage.getItem(DRAFT_KEY) || "{}");
+        const hit = all[`${dateInput.value}_${dayKey}`];
+        if (Array.isArray(hit) && hit.length === PLAN[dayKey].exercises.length) {
+          state[dayKey] = hit;
+          return true;
+        }
+      } catch (_) {}
+      return false;
+    }
+
+    function clearDraft() {
+      try {
+        const all = JSON.parse(localStorage.getItem(DRAFT_KEY) || "{}");
+        delete all[draftKey()];
+        localStorage.setItem(DRAFT_KEY, JSON.stringify(all));
+      } catch (_) {}
+    }
+
+    function initDayState(dayKey) {
+      if (!state[dayKey]) {
+        if (!loadDraft(dayKey)) {
+          state[dayKey] = PLAN[dayKey].exercises.map(ex => ({
+            optIdx: 0,
+            sets: Array.from({ length: ex.sets }, () => [{ w: "", r: "" }])
+          }));
+        }
+      }
+    }
+
+    function setStatus(msg, type = "") {
+      const el = document.getElementById("status-line");
+      el.textContent = msg;
+      el.className = "status-line mono " + type;
+    }
+
+    function renderTabs() {
+      const box = document.getElementById("day-tabs");
+      box.innerHTML = "";
+      Object.keys(PLAN).forEach(dayKey => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "day-tab mono" + (dayKey === currentDay ? " active" : "");
+        btn.textContent = PLAN[dayKey].label;
+        btn.onclick = () => {
+          currentDay = dayKey;
+          const restored = !state[currentDay] && loadDraft(currentDay);
+          initDayState(currentDay);
+          renderAll();
+          setStatus(restored ? "[DRAFT RESTORED · " + dayKey + "]" : "[SWITCHED · " + dayKey + "]");
+        };
+        box.appendChild(btn);
+      });
+    }
+
+    function isValidWeight(v) {
+      if (v === "") return true;
+      if (!/^-?\d+(\.\d{1,2})?$/.test(v)) return false;
+      const n = Number(v);
+      return n >= -100 && n <= 300;
+    }
+
+    function isValidReps(v) {
+      if (v === "") return true;
+      if (!/^\d+$/.test(v)) return false;
+      const n = Number(v);
+      return n >= 1 && n <= 100;
+    }
+
+    function renderExercises() {
+      initDayState(currentDay);
+      document.getElementById("prep-content").innerHTML = PLAN[currentDay].prep;
+      const list = document.getElementById("exercise-list");
+      list.innerHTML = "";
+
+      PLAN[currentDay].exercises.forEach((exMeta, exIdx) => {
+        const exState = state[currentDay][exIdx];
+        const opt = exMeta.options[exState.optIdx || 0];
+        const card = document.createElement("section");
+        card.className = "ex-card";
+
+        const idxStr = String(exIdx + 1).padStart(2, "0");
+        const head = document.createElement("div");
+        head.className = "ex-head";
+        head.innerHTML = `<div class="ex-title"><span class="ex-idx mono">${idxStr}</span>${opt.name}</div>`;
+
+        const right = document.createElement("div");
+        right.className = "ex-right";
+        if (exMeta.options.length > 1) {
+          const swapBtn = document.createElement("button");
+          swapBtn.type = "button";
+          swapBtn.className = "btn-sm";
+          swapBtn.textContent = "SWAP";
+          swapBtn.onclick = () => {
+            exState.optIdx = (exState.optIdx + 1) % exMeta.options.length;
+            saveDraft();
+            renderExercises();
+          };
+          right.appendChild(swapBtn);
+        }
+        const targetSpan = document.createElement("span");
+        targetSpan.className = "ex-target mono";
+        targetSpan.textContent = exMeta.target;
+        right.appendChild(targetSpan);
+        head.appendChild(right);
+        card.appendChild(head);
+
+        const cueDiv = document.createElement("div");
+        cueDiv.className = "ex-cue";
+        cueDiv.textContent = opt.cue;
+        card.appendChild(cueDiv);
+
+        exState.sets.forEach((segs, setIdx) => {
+          const row = document.createElement("div");
+          row.className = "set-row";
+          const inner = document.createElement("div");
+          inner.className = "set-main";
+
+          const lbl = document.createElement("span");
+          lbl.className = "set-label mono";
+          lbl.textContent = `S${setIdx + 1}`;
+          inner.appendChild(lbl);
+
+          const segGroup = document.createElement("div");
+          segGroup.className = "seg-group";
+
+          segs.forEach((seg, segIdx) => {
+            if (segIdx > 0) {
+              const plus = document.createElement("span");
+              plus.className = "mono";
+              plus.style.color = "var(--text-3)";
+              plus.textContent = "+";
+              segGroup.appendChild(plus);
+            }
+            const segItem = document.createElement("div");
+            segItem.className = "seg-item";
+
+            const wIn = document.createElement("input");
+            wIn.type = "text";
+            wIn.inputMode = "decimal";
+            wIn.placeholder = "kg";
+            wIn.value = seg.w;
+            wIn.className = "num-input" + (isValidWeight(seg.w) ? "" : " invalid");
+            wIn.oninput = (e) => {
+              seg.w = e.target.value.trim();
+              wIn.className = "num-input" + (isValidWeight(seg.w) ? "" : " invalid");
+              saveDraft();
+            };
+
+            const xSpan = document.createElement("span");
+            xSpan.className = "mono";
+            xSpan.style.color = "var(--text-3)";
+            xSpan.textContent = "×";
+
+            const rIn = document.createElement("input");
+            rIn.type = "text";
+            rIn.inputMode = "numeric";
+            rIn.placeholder = "次";
+            rIn.value = seg.r;
+            rIn.className = "num-input" + (isValidReps(seg.r) ? "" : " invalid");
+            rIn.oninput = (e) => {
+              seg.r = e.target.value.trim();
+              rIn.className = "num-input" + (isValidReps(seg.r) ? "" : " invalid");
+              saveDraft();
+            };
+
+            segItem.appendChild(wIn);
+            segItem.appendChild(xSpan);
+            segItem.appendChild(rIn);
+            segGroup.appendChild(segItem);
+          });
+
+          const dropBtn = document.createElement("button");
+          dropBtn.type = "button";
+          dropBtn.className = "btn-sm";
+          dropBtn.textContent = "+DROP";
+          dropBtn.onclick = () => {
+            segs.push({ w: "", r: "" });
+            saveDraft();
+            renderExercises();
+          };
+
+          const delBtn = document.createElement("button");
+          delBtn.type = "button";
+          delBtn.className = "btn-sm btn-del";
+          delBtn.textContent = "×";
+          delBtn.onclick = () => {
+            if (segs.length > 1) {
+              segs.pop();
+            } else if (exState.sets.length > 1) {
+              exState.sets.splice(setIdx, 1);
+            } else {
+              segs[0] = { w: "", r: "" };
+            }
+            saveDraft();
+            renderExercises();
+          };
+
+          inner.appendChild(segGroup);
+          inner.appendChild(dropBtn);
+          inner.appendChild(delBtn);
+          row.appendChild(inner);
+          card.appendChild(row);
+        });
+
+        const acts = document.createElement("div");
+        acts.className = "ex-actions";
+        const addSetBtn = document.createElement("button");
+        addSetBtn.type = "button";
+        addSetBtn.className = "btn-sm";
+        addSetBtn.textContent = "+ ADD SET";
+        addSetBtn.onclick = () => {
+          exState.sets.push([{ w: "", r: "" }]);
+          saveDraft();
+          renderExercises();
+        };
+        acts.appendChild(addSetBtn);
+        card.appendChild(acts);
+        list.appendChild(card);
+      });
+    }
+
+    function renderAll() {
+      renderTabs();
+      renderExercises();
+    }
+
+    dateInput.onchange = () => {
+      delete state[currentDay];
+      const restored = loadDraft(currentDay);
+      initDayState(currentDay);
+      renderExercises();
+      if (restored) setStatus("[DRAFT RESTORED]", "ok");
+    };
+
+    document.getElementById("btn-clear").onclick = () => {
+      clearDraft();
+      delete state[currentDay];
+      initDayState(currentDay);
+      renderExercises();
+      setStatus("[CLEARED]", "ok");
+    };
+
+    document.getElementById("btn-copy").onclick = async () => {
+      const dateVal = dateInput.value;
+      if (!dateVal) {
+        setStatus("[ERR · SELECT DATE]", "err");
+        return;
+      }
+
+      const lines = ["# WORKOUT_LOG v1", `DATE: ${dateVal}`, `DAY: ${currentDay}`];
+      let exCount = 0;
+      let setCount = 0;
+      let hasInvalid = false;
+
+      state[currentDay].forEach((exState, exIdx) => {
+        const opt = PLAN[currentDay].exercises[exIdx].options[exState.optIdx || 0];
+        const validGroups = [];
+        exState.sets.forEach(segs => {
+          const validSegs = [];
+          segs.forEach(seg => {
+            if (seg.w === "" && seg.r === "") return;
+            if (seg.w === "" || seg.r === "") return;
+            if (!isValidWeight(seg.w) || !isValidReps(seg.r)) {
+              hasInvalid = true;
+              return;
+            }
+            const wNum = Number(seg.w);
+            const wStr = Number.isInteger(wNum) ? String(wNum) : String(Number(wNum.toFixed(2)));
+            validSegs.push(`${wStr}x${parseInt(seg.r, 10)}`);
+          });
+          if (validSegs.length > 0) {
+            validGroups.push(validSegs.join("+"));
+          }
+        });
+        if (validGroups.length > 0) {
+          lines.push(`- ${opt.name} | ${validGroups.join(", ")}`);
+          exCount++;
+          setCount += validGroups.length;
+        }
+      });
+
+      if (hasInvalid) {
+        setStatus("[ERR · INVALID WEIGHT OR REPS]", "err");
+        return;
+      }
+      if (exCount === 0) {
+        setStatus("[ERR · NO VALID SETS]", "err");
+        return;
+      }
+
+      const output = lines.join("\n");
+      try {
+        await navigator.clipboard.writeText(output);
+        setStatus(`[COPIED · ${exCount} EXERCISES / ${setCount} SETS]`, "ok");
+      } catch (e) {
+        setStatus("[ERR · CLIPBOARD PERMISSION DENIED]", "err");
+      }
+    };
+
+    const restoredOnLoad = loadDraft(currentDay);
+    initDayState(currentDay);
+    renderAll();
+    if (restoredOnLoad) setStatus("[DRAFT RESTORED]", "ok");
+  </script>
+</body>
+</html>
