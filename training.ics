@@ -3,13 +3,14 @@ VERSION:2.0
 PRODID:-//Antigravity//Training Calendar//ZH
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:2026训练计划（背腿胸循环）
+X-WR-CALNAME:2026训练计划（背胸腿循环）
 X-WR-TIMEZONE:Asia/Shanghai
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:training-20261201@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261201T120000
 DTEND;TZID=Asia/Shanghai:20261201T131000
 SUMMARY:🏋️ Day 1：背 + 后束 + 二头 + 腹
@@ -34,7 +35,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261202@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261202T120000
 DTEND;TZID=Asia/Shanghai:20261202T131000
 SUMMARY:🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补充
@@ -61,7 +63,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261203@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261203T120000
 DTEND;TZID=Asia/Shanghai:20261203T131000
 SUMMARY:💪 Day 3：胸 + 三头 + 后束 + 腹
@@ -87,7 +90,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261205@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:0
 DTSTART;TZID=Asia/Shanghai:20261205T120000
 DTEND;TZID=Asia/Shanghai:20261205T131000
 SUMMARY:🏋️ Day 1：背 + 后束 + 二头 + 腹
@@ -112,37 +116,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261206@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20261206T120000
 DTEND;TZID=Asia/Shanghai:20261206T131000
-SUMMARY:🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补充
-DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
-  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
- d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
- ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
- 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
- ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
- 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
- ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
- 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
- 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
- 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
- 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
- 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
- 后至少消化25分钟再练。
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:准备热身：🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补
- 充
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:training-20261207@antigravity.local
-DTSTAMP:20261201T020832Z
-DTSTART;TZID=Asia/Shanghai:20261207T120000
-DTEND;TZID=Asia/Shanghai:20261207T131000
-SUMMARY:💪 Day 3：胸 + 三头 + 后束 + 腹
+SUMMARY:💪 Day 2：胸 + 三头 + 后束 + 腹
 DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
   18:00-22:00）\n\n【练前热身（4分钟）】\n1. 弹力带肩外旋
  ：每侧15次×1-2组（护肩袖核心）\n2. 俯卧撑肩胛激活：10
@@ -159,13 +137,42 @@ DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
  肌拉伸不要省，防止加重圆肩。
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:准备热身：💪 Day 3：胸 + 三头 + 后束 + 腹
+DESCRIPTION:准备热身：💪 Day 2：胸 + 三头 + 后束 + 腹
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261207@antigravity.local
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
+DTSTART;TZID=Asia/Shanghai:20261207T120000
+DTEND;TZID=Asia/Shanghai:20261207T131000
+SUMMARY:🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补充
+DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
+  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
+ d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
+ ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
+ 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
+ ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
+ 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
+ ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
+ 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
+ 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
+ 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
+ 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
+ 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
+ 后至少消化25分钟再练。
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:准备热身：🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补
+ 充
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261209@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20261209T120000
 DTEND;TZID=Asia/Shanghai:20261209T131000
 SUMMARY:🏋️ Day 1：背 + 后束 + 二头 + 腹
@@ -190,37 +197,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261210@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20261210T120000
 DTEND;TZID=Asia/Shanghai:20261210T131000
-SUMMARY:🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补充
-DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
-  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
- d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
- ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
- 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
- ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
- 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
- ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
- 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
- 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
- 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
- 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
- 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
- 后至少消化25分钟再练。
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:准备热身：🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补
- 充
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:training-20261211@antigravity.local
-DTSTAMP:20261201T020832Z
-DTSTART;TZID=Asia/Shanghai:20261211T120000
-DTEND;TZID=Asia/Shanghai:20261211T131000
-SUMMARY:💪 Day 3：胸 + 三头 + 后束 + 腹
+SUMMARY:💪 Day 2：胸 + 三头 + 后束 + 腹
 DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
   18:00-22:00）\n\n【练前热身（4分钟）】\n1. 弹力带肩外旋
  ：每侧15次×1-2组（护肩袖核心）\n2. 俯卧撑肩胛激活：10
@@ -237,13 +218,42 @@ DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
  肌拉伸不要省，防止加重圆肩。
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:准备热身：💪 Day 3：胸 + 三头 + 后束 + 腹
+DESCRIPTION:准备热身：💪 Day 2：胸 + 三头 + 后束 + 腹
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261211@antigravity.local
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
+DTSTART;TZID=Asia/Shanghai:20261211T120000
+DTEND;TZID=Asia/Shanghai:20261211T131000
+SUMMARY:🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补充
+DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
+  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
+ d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
+ ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
+ 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
+ ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
+ 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
+ ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
+ 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
+ 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
+ 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
+ 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
+ 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
+ 后至少消化25分钟再练。
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:准备热身：🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补
+ 充
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261213@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20261213T120000
 DTEND;TZID=Asia/Shanghai:20261213T131000
 SUMMARY:🏋️ Day 1：背 + 后束 + 二头 + 腹
@@ -268,37 +278,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261214@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20261214T120000
 DTEND;TZID=Asia/Shanghai:20261214T131000
-SUMMARY:🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补充
-DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
-  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
- d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
- ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
- 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
- ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
- 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
- ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
- 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
- 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
- 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
- 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
- 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
- 后至少消化25分钟再练。
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:准备热身：🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补
- 充
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:training-20261215@antigravity.local
-DTSTAMP:20261201T020832Z
-DTSTART;TZID=Asia/Shanghai:20261215T120000
-DTEND;TZID=Asia/Shanghai:20261215T131000
-SUMMARY:💪 Day 3：胸 + 三头 + 后束 + 腹
+SUMMARY:💪 Day 2：胸 + 三头 + 后束 + 腹
 DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
   18:00-22:00）\n\n【练前热身（4分钟）】\n1. 弹力带肩外旋
  ：每侧15次×1-2组（护肩袖核心）\n2. 俯卧撑肩胛激活：10
@@ -315,13 +299,42 @@ DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
  肌拉伸不要省，防止加重圆肩。
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:准备热身：💪 Day 3：胸 + 三头 + 后束 + 腹
+DESCRIPTION:准备热身：💪 Day 2：胸 + 三头 + 后束 + 腹
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261215@antigravity.local
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
+DTSTART;TZID=Asia/Shanghai:20261215T120000
+DTEND;TZID=Asia/Shanghai:20261215T131000
+SUMMARY:🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补充
+DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
+  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
+ d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
+ ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
+ 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
+ ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
+ 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
+ ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
+ 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
+ 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
+ 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
+ 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
+ 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
+ 后至少消化25分钟再练。
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:准备热身：🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补
+ 充
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261217@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20261217T120000
 DTEND;TZID=Asia/Shanghai:20261217T131000
 SUMMARY:🏋️ Day 1：背 + 后束 + 二头 + 腹
@@ -346,37 +359,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261218@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20261218T120000
 DTEND;TZID=Asia/Shanghai:20261218T131000
-SUMMARY:🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补充
-DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
-  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
- d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
- ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
- 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
- ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
- 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
- ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
- 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
- 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
- 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
- 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
- 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
- 后至少消化25分钟再练。
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:准备热身：🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补
- 充
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:training-20261219@antigravity.local
-DTSTAMP:20261201T020832Z
-DTSTART;TZID=Asia/Shanghai:20261219T120000
-DTEND;TZID=Asia/Shanghai:20261219T131000
-SUMMARY:💪 Day 3：胸 + 三头 + 后束 + 腹
+SUMMARY:💪 Day 2：胸 + 三头 + 后束 + 腹
 DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
   18:00-22:00）\n\n【练前热身（4分钟）】\n1. 弹力带肩外旋
  ：每侧15次×1-2组（护肩袖核心）\n2. 俯卧撑肩胛激活：10
@@ -393,13 +380,42 @@ DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
  肌拉伸不要省，防止加重圆肩。
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:准备热身：💪 Day 3：胸 + 三头 + 后束 + 腹
+DESCRIPTION:准备热身：💪 Day 2：胸 + 三头 + 后束 + 腹
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261219@antigravity.local
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
+DTSTART;TZID=Asia/Shanghai:20261219T120000
+DTEND;TZID=Asia/Shanghai:20261219T131000
+SUMMARY:🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补充
+DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
+  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
+ d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
+ ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
+ 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
+ ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
+ 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
+ ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
+ 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
+ 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
+ 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
+ 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
+ 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
+ 后至少消化25分钟再练。
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:准备热身：🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补
+ 充
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261221@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20261221T120000
 DTEND;TZID=Asia/Shanghai:20261221T131000
 SUMMARY:🏋️ Day 1：背 + 后束 + 二头 + 腹
@@ -424,37 +440,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261222@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20261222T120000
 DTEND;TZID=Asia/Shanghai:20261222T131000
-SUMMARY:🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补充
-DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
-  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
- d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
- ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
- 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
- ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
- 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
- ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
- 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
- 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
- 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
- 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
- 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
- 后至少消化25分钟再练。
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:准备热身：🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补
- 充
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:training-20261223@antigravity.local
-DTSTAMP:20261201T020832Z
-DTSTART;TZID=Asia/Shanghai:20261223T120000
-DTEND;TZID=Asia/Shanghai:20261223T131000
-SUMMARY:💪 Day 3：胸 + 三头 + 后束 + 腹
+SUMMARY:💪 Day 2：胸 + 三头 + 后束 + 腹
 DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
   18:00-22:00）\n\n【练前热身（4分钟）】\n1. 弹力带肩外旋
  ：每侧15次×1-2组（护肩袖核心）\n2. 俯卧撑肩胛激活：10
@@ -471,13 +461,42 @@ DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
  肌拉伸不要省，防止加重圆肩。
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:准备热身：💪 Day 3：胸 + 三头 + 后束 + 腹
+DESCRIPTION:准备热身：💪 Day 2：胸 + 三头 + 后束 + 腹
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261223@antigravity.local
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
+DTSTART;TZID=Asia/Shanghai:20261223T120000
+DTEND;TZID=Asia/Shanghai:20261223T131000
+SUMMARY:🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补充
+DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
+  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
+ d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
+ ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
+ 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
+ ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
+ 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
+ ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
+ 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
+ 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
+ 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
+ 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
+ 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
+ 后至少消化25分钟再练。
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:准备热身：🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补
+ 充
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261225@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20261225T120000
 DTEND;TZID=Asia/Shanghai:20261225T131000
 SUMMARY:🏋️ Day 1：背 + 后束 + 二头 + 腹
@@ -502,37 +521,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261226@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20261226T120000
 DTEND;TZID=Asia/Shanghai:20261226T131000
-SUMMARY:🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补充
-DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
-  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
- d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
- ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
- 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
- ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
- 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
- ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
- 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
- 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
- 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
- 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
- 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
- 后至少消化25分钟再练。
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:准备热身：🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补
- 充
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:training-20261227@antigravity.local
-DTSTAMP:20261201T020832Z
-DTSTART;TZID=Asia/Shanghai:20261227T120000
-DTEND;TZID=Asia/Shanghai:20261227T131000
-SUMMARY:💪 Day 3：胸 + 三头 + 后束 + 腹
+SUMMARY:💪 Day 2：胸 + 三头 + 后束 + 腹
 DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
   18:00-22:00）\n\n【练前热身（4分钟）】\n1. 弹力带肩外旋
  ：每侧15次×1-2组（护肩袖核心）\n2. 俯卧撑肩胛激活：10
@@ -549,13 +542,42 @@ DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
  肌拉伸不要省，防止加重圆肩。
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:准备热身：💪 Day 3：胸 + 三头 + 后束 + 腹
+DESCRIPTION:准备热身：💪 Day 2：胸 + 三头 + 后束 + 腹
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261227@antigravity.local
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
+DTSTART;TZID=Asia/Shanghai:20261227T120000
+DTEND;TZID=Asia/Shanghai:20261227T131000
+SUMMARY:🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补充
+DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
+  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
+ d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
+ ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
+ 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
+ ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
+ 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
+ ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
+ 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
+ 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
+ 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
+ 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
+ 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
+ 后至少消化25分钟再练。
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:准备热身：🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补
+ 充
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261229@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20261229T120000
 DTEND;TZID=Asia/Shanghai:20261229T131000
 SUMMARY:🏋️ Day 1：背 + 后束 + 二头 + 腹
@@ -580,37 +602,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20261230@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20261230T120000
 DTEND;TZID=Asia/Shanghai:20261230T131000
-SUMMARY:🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补充
-DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
-  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
- d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
- ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
- 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
- ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
- 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
- ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
- 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
- 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
- 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
- 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
- 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
- 后至少消化25分钟再练。
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:准备热身：🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补
- 充
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:training-20261231@antigravity.local
-DTSTAMP:20261201T020832Z
-DTSTART;TZID=Asia/Shanghai:20261231T120000
-DTEND;TZID=Asia/Shanghai:20261231T131000
-SUMMARY:💪 Day 3：胸 + 三头 + 后束 + 腹
+SUMMARY:💪 Day 2：胸 + 三头 + 后束 + 腹
 DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
   18:00-22:00）\n\n【练前热身（4分钟）】\n1. 弹力带肩外旋
  ：每侧15次×1-2组（护肩袖核心）\n2. 俯卧撑肩胛激活：10
@@ -627,13 +623,42 @@ DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
  肌拉伸不要省，防止加重圆肩。
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:准备热身：💪 Day 3：胸 + 三头 + 后束 + 腹
+DESCRIPTION:准备热身：💪 Day 2：胸 + 三头 + 后束 + 腹
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20261231@antigravity.local
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
+DTSTART;TZID=Asia/Shanghai:20261231T120000
+DTEND;TZID=Asia/Shanghai:20261231T131000
+SUMMARY:🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补充
+DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
+  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
+ d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
+ ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
+ 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
+ ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
+ 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
+ ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
+ 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
+ 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
+ 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
+ 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
+ 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
+ 后至少消化25分钟再练。
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:准备热身：🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补
+ 充
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20270102@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20270102T120000
 DTEND;TZID=Asia/Shanghai:20270102T131000
 SUMMARY:🏋️ Day 1：背 + 后束 + 二头 + 腹
@@ -658,37 +683,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20270103@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20270103T120000
 DTEND;TZID=Asia/Shanghai:20270103T131000
-SUMMARY:🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补充
-DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
-  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
- d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
- ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
- 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
- ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
- 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
- ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
- 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
- 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
- 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
- 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
- 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
- 后至少消化25分钟再练。
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:准备热身：🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补
- 充
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:training-20270104@antigravity.local
-DTSTAMP:20261201T020832Z
-DTSTART;TZID=Asia/Shanghai:20270104T120000
-DTEND;TZID=Asia/Shanghai:20270104T131000
-SUMMARY:💪 Day 3：胸 + 三头 + 后束 + 腹
+SUMMARY:💪 Day 2：胸 + 三头 + 后束 + 腹
 DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
   18:00-22:00）\n\n【练前热身（4分钟）】\n1. 弹力带肩外旋
  ：每侧15次×1-2组（护肩袖核心）\n2. 俯卧撑肩胛激活：10
@@ -705,13 +704,42 @@ DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
  肌拉伸不要省，防止加重圆肩。
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:准备热身：💪 Day 3：胸 + 三头 + 后束 + 腹
+DESCRIPTION:准备热身：💪 Day 2：胸 + 三头 + 后束 + 腹
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20270104@antigravity.local
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
+DTSTART;TZID=Asia/Shanghai:20270104T120000
+DTEND;TZID=Asia/Shanghai:20270104T131000
+SUMMARY:🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补充
+DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
+  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
+ d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
+ ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
+ 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
+ ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
+ 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
+ ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
+ 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
+ 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
+ 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
+ 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
+ 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
+ 后至少消化25分钟再练。
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:准备热身：🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补
+ 充
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20270106@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20270106T120000
 DTEND;TZID=Asia/Shanghai:20270106T131000
 SUMMARY:🏋️ Day 1：背 + 后束 + 二头 + 腹
@@ -736,37 +764,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20270107@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20270107T120000
 DTEND;TZID=Asia/Shanghai:20270107T131000
-SUMMARY:🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补充
-DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
-  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
- d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
- ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
- 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
- ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
- 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
- ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
- 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
- 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
- 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
- 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
- 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
- 后至少消化25分钟再练。
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:准备热身：🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补
- 充
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:training-20270108@antigravity.local
-DTSTAMP:20261201T020832Z
-DTSTART;TZID=Asia/Shanghai:20270108T120000
-DTEND;TZID=Asia/Shanghai:20270108T131000
-SUMMARY:💪 Day 3：胸 + 三头 + 后束 + 腹
+SUMMARY:💪 Day 2：胸 + 三头 + 后束 + 腹
 DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
   18:00-22:00）\n\n【练前热身（4分钟）】\n1. 弹力带肩外旋
  ：每侧15次×1-2组（护肩袖核心）\n2. 俯卧撑肩胛激活：10
@@ -783,13 +785,42 @@ DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
  肌拉伸不要省，防止加重圆肩。
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:准备热身：💪 Day 3：胸 + 三头 + 后束 + 腹
+DESCRIPTION:准备热身：💪 Day 2：胸 + 三头 + 后束 + 腹
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20270108@antigravity.local
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
+DTSTART;TZID=Asia/Shanghai:20270108T120000
+DTEND;TZID=Asia/Shanghai:20270108T131000
+SUMMARY:🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补充
+DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
+  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
+ d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
+ ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
+ 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
+ ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
+ 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
+ ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
+ 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
+ 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
+ 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
+ 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
+ 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
+ 后至少消化25分钟再练。
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:准备热身：🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补
+ 充
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20270110@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20270110T120000
 DTEND;TZID=Asia/Shanghai:20270110T131000
 SUMMARY:🏋️ Day 1：背 + 后束 + 二头 + 腹
@@ -814,37 +845,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20270111@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20270111T120000
 DTEND;TZID=Asia/Shanghai:20270111T131000
-SUMMARY:🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补充
-DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
-  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
- d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
- ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
- 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
- ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
- 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
- ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
- 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
- 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
- 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
- 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
- 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
- 后至少消化25分钟再练。
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:准备热身：🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补
- 充
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:training-20270112@antigravity.local
-DTSTAMP:20261201T020832Z
-DTSTART;TZID=Asia/Shanghai:20270112T120000
-DTEND;TZID=Asia/Shanghai:20270112T131000
-SUMMARY:💪 Day 3：胸 + 三头 + 后束 + 腹
+SUMMARY:💪 Day 2：胸 + 三头 + 后束 + 腹
 DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
   18:00-22:00）\n\n【练前热身（4分钟）】\n1. 弹力带肩外旋
  ：每侧15次×1-2组（护肩袖核心）\n2. 俯卧撑肩胛激活：10
@@ -861,13 +866,42 @@ DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
  肌拉伸不要省，防止加重圆肩。
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:准备热身：💪 Day 3：胸 + 三头 + 后束 + 腹
+DESCRIPTION:准备热身：💪 Day 2：胸 + 三头 + 后束 + 腹
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20270112@antigravity.local
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
+DTSTART;TZID=Asia/Shanghai:20270112T120000
+DTEND;TZID=Asia/Shanghai:20270112T131000
+SUMMARY:🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补充
+DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
+  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
+ d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
+ ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
+ 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
+ ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
+ 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
+ ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
+ 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
+ 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
+ 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
+ 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
+ 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
+ 后至少消化25分钟再练。
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:准备热身：🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补
+ 充
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20270114@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20270114T120000
 DTEND;TZID=Asia/Shanghai:20270114T131000
 SUMMARY:🏋️ Day 1：背 + 后束 + 二头 + 腹
@@ -892,37 +926,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20270115@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20270115T120000
 DTEND;TZID=Asia/Shanghai:20270115T131000
-SUMMARY:🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补充
-DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
-  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
- d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
- ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
- 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
- ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
- 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
- ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
- 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
- 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
- 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
- 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
- 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
- 后至少消化25分钟再练。
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:准备热身：🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补
- 充
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:training-20270116@antigravity.local
-DTSTAMP:20261201T020832Z
-DTSTART;TZID=Asia/Shanghai:20270116T120000
-DTEND;TZID=Asia/Shanghai:20270116T131000
-SUMMARY:💪 Day 3：胸 + 三头 + 后束 + 腹
+SUMMARY:💪 Day 2：胸 + 三头 + 后束 + 腹
 DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
   18:00-22:00）\n\n【练前热身（4分钟）】\n1. 弹力带肩外旋
  ：每侧15次×1-2组（护肩袖核心）\n2. 俯卧撑肩胛激活：10
@@ -939,13 +947,42 @@ DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
  肌拉伸不要省，防止加重圆肩。
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:准备热身：💪 Day 3：胸 + 三头 + 后束 + 腹
+DESCRIPTION:准备热身：💪 Day 2：胸 + 三头 + 后束 + 腹
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20270116@antigravity.local
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
+DTSTART;TZID=Asia/Shanghai:20270116T120000
+DTEND;TZID=Asia/Shanghai:20270116T131000
+SUMMARY:🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补充
+DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
+  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
+ d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
+ ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
+ 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
+ ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
+ 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
+ ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
+ 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
+ 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
+ 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
+ 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
+ 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
+ 后至少消化25分钟再练。
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:准备热身：🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补
+ 充
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20270118@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20270118T120000
 DTEND;TZID=Asia/Shanghai:20270118T131000
 SUMMARY:🏋️ Day 1：背 + 后束 + 二头 + 腹
@@ -970,37 +1007,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20270119@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20270119T120000
 DTEND;TZID=Asia/Shanghai:20270119T131000
-SUMMARY:🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补充
-DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
-  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
- d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
- ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
- 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
- ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
- 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
- ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
- 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
- 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
- 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
- 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
- 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
- 后至少消化25分钟再练。
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:准备热身：🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补
- 充
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:training-20270120@antigravity.local
-DTSTAMP:20261201T020832Z
-DTSTART;TZID=Asia/Shanghai:20270120T120000
-DTEND;TZID=Asia/Shanghai:20270120T131000
-SUMMARY:💪 Day 3：胸 + 三头 + 后束 + 腹
+SUMMARY:💪 Day 2：胸 + 三头 + 后束 + 腹
 DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
   18:00-22:00）\n\n【练前热身（4分钟）】\n1. 弹力带肩外旋
  ：每侧15次×1-2组（护肩袖核心）\n2. 俯卧撑肩胛激活：10
@@ -1017,13 +1028,42 @@ DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
  肌拉伸不要省，防止加重圆肩。
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:准备热身：💪 Day 3：胸 + 三头 + 后束 + 腹
+DESCRIPTION:准备热身：💪 Day 2：胸 + 三头 + 后束 + 腹
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20270120@antigravity.local
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
+DTSTART;TZID=Asia/Shanghai:20270120T120000
+DTEND;TZID=Asia/Shanghai:20270120T131000
+SUMMARY:🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补充
+DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
+  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
+ d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
+ ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
+ 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
+ ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
+ 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
+ ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
+ 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
+ 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
+ 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
+ 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
+ 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
+ 后至少消化25分钟再练。
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:准备热身：🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补
+ 充
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20270122@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20270122T120000
 DTEND;TZID=Asia/Shanghai:20270122T131000
 SUMMARY:🏋️ Day 1：背 + 后束 + 二头 + 腹
@@ -1048,37 +1088,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20270123@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20270123T120000
 DTEND;TZID=Asia/Shanghai:20270123T131000
-SUMMARY:🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补充
-DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
-  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
- d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
- ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
- 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
- ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
- 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
- ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
- 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
- 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
- 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
- 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
- 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
- 后至少消化25分钟再练。
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:准备热身：🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补
- 充
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:training-20270124@antigravity.local
-DTSTAMP:20261201T020832Z
-DTSTART;TZID=Asia/Shanghai:20270124T120000
-DTEND;TZID=Asia/Shanghai:20270124T131000
-SUMMARY:💪 Day 3：胸 + 三头 + 后束 + 腹
+SUMMARY:💪 Day 2：胸 + 三头 + 后束 + 腹
 DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
   18:00-22:00）\n\n【练前热身（4分钟）】\n1. 弹力带肩外旋
  ：每侧15次×1-2组（护肩袖核心）\n2. 俯卧撑肩胛激活：10
@@ -1095,13 +1109,42 @@ DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
  肌拉伸不要省，防止加重圆肩。
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:准备热身：💪 Day 3：胸 + 三头 + 后束 + 腹
+DESCRIPTION:准备热身：💪 Day 2：胸 + 三头 + 后束 + 腹
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20270124@antigravity.local
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
+DTSTART;TZID=Asia/Shanghai:20270124T120000
+DTEND;TZID=Asia/Shanghai:20270124T131000
+SUMMARY:🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补充
+DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
+  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
+ d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
+ ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
+ 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
+ ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
+ 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
+ ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
+ 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
+ 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
+ 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
+ 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
+ 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
+ 后至少消化25分钟再练。
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:准备热身：🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补
+ 充
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20270126@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20270126T120000
 DTEND;TZID=Asia/Shanghai:20270126T131000
 SUMMARY:🏋️ Day 1：背 + 后束 + 二头 + 腹
@@ -1126,37 +1169,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20270127@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20270127T120000
 DTEND;TZID=Asia/Shanghai:20270127T131000
-SUMMARY:🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补充
-DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
-  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
- d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
- ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
- 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
- ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
- 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
- ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
- 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
- 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
- 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
- 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
- 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
- 后至少消化25分钟再练。
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:准备热身：🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补
- 充
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:training-20270128@antigravity.local
-DTSTAMP:20261201T020832Z
-DTSTART;TZID=Asia/Shanghai:20270128T120000
-DTEND;TZID=Asia/Shanghai:20270128T131000
-SUMMARY:💪 Day 3：胸 + 三头 + 后束 + 腹
+SUMMARY:💪 Day 2：胸 + 三头 + 后束 + 腹
 DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
   18:00-22:00）\n\n【练前热身（4分钟）】\n1. 弹力带肩外旋
  ：每侧15次×1-2组（护肩袖核心）\n2. 俯卧撑肩胛激活：10
@@ -1173,13 +1190,42 @@ DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
  肌拉伸不要省，防止加重圆肩。
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:准备热身：💪 Day 3：胸 + 三头 + 后束 + 腹
+DESCRIPTION:准备热身：💪 Day 2：胸 + 三头 + 后束 + 腹
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20270128@antigravity.local
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
+DTSTART;TZID=Asia/Shanghai:20270128T120000
+DTEND;TZID=Asia/Shanghai:20270128T131000
+SUMMARY:🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补充
+DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
+  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
+ d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
+ ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
+ 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
+ ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
+ 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
+ ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
+ 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
+ 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
+ 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
+ 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
+ 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
+ 后至少消化25分钟再练。
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:准备热身：🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补
+ 充
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20270130@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20270130T120000
 DTEND;TZID=Asia/Shanghai:20270130T131000
 SUMMARY:🏋️ Day 1：背 + 后束 + 二头 + 腹
@@ -1204,37 +1250,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20270131@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20270131T120000
 DTEND;TZID=Asia/Shanghai:20270131T131000
-SUMMARY:🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补充
-DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
-  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
- d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
- ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
- 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
- ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
- 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
- ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
- 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
- 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
- 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
- 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
- 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
- 后至少消化25分钟再练。
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:准备热身：🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补
- 充
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:training-20270201@antigravity.local
-DTSTAMP:20261201T020832Z
-DTSTART;TZID=Asia/Shanghai:20270201T120000
-DTEND;TZID=Asia/Shanghai:20270201T131000
-SUMMARY:💪 Day 3：胸 + 三头 + 后束 + 腹
+SUMMARY:💪 Day 2：胸 + 三头 + 后束 + 腹
 DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
   18:00-22:00）\n\n【练前热身（4分钟）】\n1. 弹力带肩外旋
  ：每侧15次×1-2组（护肩袖核心）\n2. 俯卧撑肩胛激活：10
@@ -1251,13 +1271,42 @@ DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
  肌拉伸不要省，防止加重圆肩。
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:准备热身：💪 Day 3：胸 + 三头 + 后束 + 腹
+DESCRIPTION:准备热身：💪 Day 2：胸 + 三头 + 后束 + 腹
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20270201@antigravity.local
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
+DTSTART;TZID=Asia/Shanghai:20270201T120000
+DTEND;TZID=Asia/Shanghai:20270201T131000
+SUMMARY:🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补充
+DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
+  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
+ d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
+ ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
+ 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
+ ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
+ 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
+ ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
+ 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
+ 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
+ 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
+ 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
+ 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
+ 后至少消化25分钟再练。
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:准备热身：🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补
+ 充
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20270203@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20270203T120000
 DTEND;TZID=Asia/Shanghai:20270203T131000
 SUMMARY:🏋️ Day 1：背 + 后束 + 二头 + 腹
@@ -1282,37 +1331,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20270204@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20270204T120000
 DTEND;TZID=Asia/Shanghai:20270204T131000
-SUMMARY:🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补充
-DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
-  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
- d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
- ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
- 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
- ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
- 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
- ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
- 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
- 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
- 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
- 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
- 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
- 后至少消化25分钟再练。
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:准备热身：🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补
- 充
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:training-20270205@antigravity.local
-DTSTAMP:20261201T020832Z
-DTSTART;TZID=Asia/Shanghai:20270205T120000
-DTEND;TZID=Asia/Shanghai:20270205T131000
-SUMMARY:💪 Day 3：胸 + 三头 + 后束 + 腹
+SUMMARY:💪 Day 2：胸 + 三头 + 后束 + 腹
 DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
   18:00-22:00）\n\n【练前热身（4分钟）】\n1. 弹力带肩外旋
  ：每侧15次×1-2组（护肩袖核心）\n2. 俯卧撑肩胛激活：10
@@ -1329,13 +1352,42 @@ DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
  肌拉伸不要省，防止加重圆肩。
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:准备热身：💪 Day 3：胸 + 三头 + 后束 + 腹
+DESCRIPTION:准备热身：💪 Day 2：胸 + 三头 + 后束 + 腹
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20270205@antigravity.local
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
+DTSTART;TZID=Asia/Shanghai:20270205T120000
+DTEND;TZID=Asia/Shanghai:20270205T131000
+SUMMARY:🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补充
+DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
+  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
+ d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
+ ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
+ 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
+ ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
+ 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
+ ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
+ 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
+ 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
+ 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
+ 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
+ 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
+ 后至少消化25分钟再练。
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:准备热身：🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补
+ 充
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20270207@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20270207T120000
 DTEND;TZID=Asia/Shanghai:20270207T131000
 SUMMARY:🏋️ Day 1：背 + 后束 + 二头 + 腹
@@ -1360,37 +1412,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20270208@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20270208T120000
 DTEND;TZID=Asia/Shanghai:20270208T131000
-SUMMARY:🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补充
-DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
-  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
- d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
- ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
- 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
- ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
- 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
- ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
- 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
- 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
- 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
- 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
- 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
- 后至少消化25分钟再练。
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:准备热身：🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补
- 充
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:training-20270209@antigravity.local
-DTSTAMP:20261201T020832Z
-DTSTART;TZID=Asia/Shanghai:20270209T120000
-DTEND;TZID=Asia/Shanghai:20270209T131000
-SUMMARY:💪 Day 3：胸 + 三头 + 后束 + 腹
+SUMMARY:💪 Day 2：胸 + 三头 + 后束 + 腹
 DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
   18:00-22:00）\n\n【练前热身（4分钟）】\n1. 弹力带肩外旋
  ：每侧15次×1-2组（护肩袖核心）\n2. 俯卧撑肩胛激活：10
@@ -1407,13 +1433,42 @@ DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
  肌拉伸不要省，防止加重圆肩。
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:准备热身：💪 Day 3：胸 + 三头 + 后束 + 腹
+DESCRIPTION:准备热身：💪 Day 2：胸 + 三头 + 后束 + 腹
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20270209@antigravity.local
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
+DTSTART;TZID=Asia/Shanghai:20270209T120000
+DTEND;TZID=Asia/Shanghai:20270209T131000
+SUMMARY:🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补充
+DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
+  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
+ d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
+ ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
+ 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
+ ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
+ 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
+ ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
+ 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
+ 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
+ 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
+ 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
+ 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
+ 后至少消化25分钟再练。
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:准备热身：🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补
+ 充
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20270211@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20270211T120000
 DTEND;TZID=Asia/Shanghai:20270211T131000
 SUMMARY:🏋️ Day 1：背 + 后束 + 二头 + 腹
@@ -1438,37 +1493,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20270212@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20270212T120000
 DTEND;TZID=Asia/Shanghai:20270212T131000
-SUMMARY:🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补充
-DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
-  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
- d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
- ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
- 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
- ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
- 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
- ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
- 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
- 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
- 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
- 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
- 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
- 后至少消化25分钟再练。
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:准备热身：🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补
- 充
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:training-20270213@antigravity.local
-DTSTAMP:20261201T020832Z
-DTSTART;TZID=Asia/Shanghai:20270213T120000
-DTEND;TZID=Asia/Shanghai:20270213T131000
-SUMMARY:💪 Day 3：胸 + 三头 + 后束 + 腹
+SUMMARY:💪 Day 2：胸 + 三头 + 后束 + 腹
 DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
   18:00-22:00）\n\n【练前热身（4分钟）】\n1. 弹力带肩外旋
  ：每侧15次×1-2组（护肩袖核心）\n2. 俯卧撑肩胛激活：10
@@ -1485,13 +1514,42 @@ DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
  肌拉伸不要省，防止加重圆肩。
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:准备热身：💪 Day 3：胸 + 三头 + 后束 + 腹
+DESCRIPTION:准备热身：💪 Day 2：胸 + 三头 + 后束 + 腹
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20270213@antigravity.local
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
+DTSTART;TZID=Asia/Shanghai:20270213T120000
+DTEND;TZID=Asia/Shanghai:20270213T131000
+SUMMARY:🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补充
+DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
+  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
+ d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
+ ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
+ 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
+ ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
+ 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
+ ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
+ 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
+ 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
+ 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
+ 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
+ 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
+ 后至少消化25分钟再练。
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:准备热身：🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补
+ 充
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20270215@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20270215T120000
 DTEND;TZID=Asia/Shanghai:20270215T131000
 SUMMARY:🏋️ Day 1：背 + 后束 + 二头 + 腹
@@ -1516,37 +1574,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20270216@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20270216T120000
 DTEND;TZID=Asia/Shanghai:20270216T131000
-SUMMARY:🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补充
-DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
-  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
- d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
- ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
- 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
- ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
- 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
- ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
- 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
- 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
- 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
- 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
- 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
- 后至少消化25分钟再练。
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:准备热身：🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补
- 充
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:training-20270217@antigravity.local
-DTSTAMP:20261201T020832Z
-DTSTART;TZID=Asia/Shanghai:20270217T120000
-DTEND;TZID=Asia/Shanghai:20270217T131000
-SUMMARY:💪 Day 3：胸 + 三头 + 后束 + 腹
+SUMMARY:💪 Day 2：胸 + 三头 + 后束 + 腹
 DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
   18:00-22:00）\n\n【练前热身（4分钟）】\n1. 弹力带肩外旋
  ：每侧15次×1-2组（护肩袖核心）\n2. 俯卧撑肩胛激活：10
@@ -1563,13 +1595,42 @@ DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
  肌拉伸不要省，防止加重圆肩。
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:准备热身：💪 Day 3：胸 + 三头 + 后束 + 腹
+DESCRIPTION:准备热身：💪 Day 2：胸 + 三头 + 后束 + 腹
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20270217@antigravity.local
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
+DTSTART;TZID=Asia/Shanghai:20270217T120000
+DTEND;TZID=Asia/Shanghai:20270217T131000
+SUMMARY:🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补充
+DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
+  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
+ d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
+ ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
+ 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
+ ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
+ 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
+ ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
+ 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
+ 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
+ 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
+ 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
+ 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
+ 后至少消化25分钟再练。
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:准备热身：🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补
+ 充
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20270219@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20270219T120000
 DTEND;TZID=Asia/Shanghai:20270219T131000
 SUMMARY:🏋️ Day 1：背 + 后束 + 二头 + 腹
@@ -1594,37 +1655,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:training-20270220@antigravity.local
-DTSTAMP:20261201T020832Z
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
 DTSTART;TZID=Asia/Shanghai:20270220T120000
 DTEND;TZID=Asia/Shanghai:20270220T131000
-SUMMARY:🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补充
-DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
-  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
- d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
- ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
- 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
- ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
- 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
- ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
- 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
- 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
- 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
- 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
- 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
- 后至少消化25分钟再练。
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:准备热身：🦵 Day 2：腿 + 髋 + 肩中束 + 手臂补
- 充
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:training-20270221@antigravity.local
-DTSTAMP:20261201T020832Z
-DTSTART;TZID=Asia/Shanghai:20270221T120000
-DTEND;TZID=Asia/Shanghai:20270221T131000
-SUMMARY:💪 Day 3：胸 + 三头 + 后束 + 腹
+SUMMARY:💪 Day 2：胸 + 三头 + 后束 + 腹
 DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
   18:00-22:00）\n\n【练前热身（4分钟）】\n1. 弹力带肩外旋
  ：每侧15次×1-2组（护肩袖核心）\n2. 俯卧撑肩胛激活：10
@@ -1641,7 +1676,35 @@ DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
  肌拉伸不要省，防止加重圆肩。
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:准备热身：💪 Day 3：胸 + 三头 + 后束 + 腹
+DESCRIPTION:准备热身：💪 Day 2：胸 + 三头 + 后束 + 腹
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:training-20270221@antigravity.local
+DTSTAMP:20261206T092053Z
+SEQUENCE:1
+DTSTART;TZID=Asia/Shanghai:20270221T120000
+DTEND;TZID=Asia/Shanghai:20270221T131000
+SUMMARY:🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补充
+DESCRIPTION:【时间窗口】12:00-13:10（若午休开会/补觉，延至
+  18:00-22:00）\n\n【练前热身（5分钟）】\n1. 伟大拉伸（Worl
+ d's Greatest Stretch）：每侧5次×1组（底部停顿2秒+胸椎转体
+ ）\n2. 徒手深蹲底部停顿：10次×1组 → 空杆深蹲：10次×1
+ 组\n\n【正式训练（19组，约43分钟）】\n1. 杠铃深蹲：4组
+ ×8-10次（前2周60-65kg找轨迹，第3周追75kg）\n2. 罗马尼亚
+ 硬拉 RDL（或传统硬拉）：3组×8-10次（护腰首选RDL 60-70kg
+ ）\n3. 倒蹬腿举（或分腿蹲2组）：3组×10-12次\n4. 【超级
+ 组】髋内收/外展（每次择一）+ 哑铃侧平举：各3-4组×12-
+ 15次\n5. 绳索锤式弯举：3组×12次（强肱肌与前臂）\n\n【
+ 练后拉伸（4分钟）】\n股四头肌拉伸（每侧30秒）+ 腘绳
+ 肌拉伸（每侧30秒）+ 蝴蝶式髋内收拉伸（45秒）\n\n【注
+ 意】深蹲/RDL留1-2次余力（RIR 1-2），下背发酸即停；午饭
+ 后至少消化25分钟再练。
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:准备热身：🦵 Day 3：腿 + 髋 + 肩中束 + 手臂补
+ 充
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT

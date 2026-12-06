@@ -8,9 +8,10 @@ import sys
 import tempfile
 import openpyxl
 
+import init_workbook
+
 ROOT = Path(__file__).parent
 SYNC_SCRIPT = ROOT / "sync_clipboard.py"
-INIT_SCRIPT = ROOT / "init_workbook.py"
 
 
 def sha256(path: Path) -> str:
@@ -34,8 +35,7 @@ def main():
     with tempfile.TemporaryDirectory() as tmp:
         tmp_dir = Path(tmp)
         wb_path = tmp_dir / "训练追踪_2026_12月版.xlsx"
-        subprocess.run([sys.executable, str(INIT_SCRIPT)], check=True, stdout=subprocess.DEVNULL)
-        shutil.copy2(ROOT / "训练追踪_2026_12月版.xlsx", wb_path)
+        init_workbook.create_workbook(wb_path)
 
         # TC-P1-01: Alternative exercises
         tc_alt = """# WORKOUT_LOG v1
